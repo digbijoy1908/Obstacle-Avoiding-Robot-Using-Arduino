@@ -22,6 +22,11 @@ An Arduino-based robot car that drives forward, detects obstacles with an ultras
 | 18650 Li-ion batteries (with holder) | 2 |
 | Jumper wires, chassis, switch | - |
 
+
+## Circuit Diagram
+
+![alt](https://github.com/digbijoy1908/Obstacle-Avoiding-Robot-Using-Arduino/blob/65f14886309ef60571d921c6ae4f60c8cd601f31/obstacle-avoiding-robot.png)
+
 ## Pin Connections
 
 | Component | Arduino Pin |
